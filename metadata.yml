@@ -1,0 +1,14 @@
+---
+:id: 451682312
+:submitters:
+- :name: Adam Shenhav
+  :email: ashenhav@asu.edu
+- :name: Proneel Das
+  :email: proneeld@asu.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-11-25 06:52:53.233026000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-11-24 22:52:53.233026000 Z
+:status: failed
+:score: 18.0

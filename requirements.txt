@@ -1,0 +1,18 @@
+# CSE 472 Project II — Python dependencies
+#
+# Proneel's scripts:
+#   collect_reddit.py
+#   detect_flamewars.py
+#
+# No third-party pip packages are required for these scripts.
+# They use only the Python 3.9+ standard library.
+#
+# Ollama is a separate application, NOT a pip requirement.
+# Install Ollama separately and run: ollama pull llama3.1:8b
+# See README.md for setup and execution commands.
+#
+requests
+pandas
+matplotlib
+# Add any non-pip prerequisites (Ollama models, external APIs,
+# system tools) in README.md rather than adding them as pip packages.
